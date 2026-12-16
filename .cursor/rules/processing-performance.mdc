@@ -22,7 +22,7 @@ globs:
 - **Batch SQL**: combine multiple `DESCRIBE` / `ALTER TABLE` / `SET TAGS` into single multi-statement operations or `information_schema` queries.
 - **Spark-parallel AI**: use `AI_QUERY` in SQL for classification / judgment calls (already used for FK AI judge and embeddings).
 - **Incremental processing**: filter by control table status, `updated_at`, or `bundle_version` before expensive operations.
-- **`columns_per_call`**: default is 20 (`variables.yml`); for wide tables (1000+ cols), consider tuning upward to reduce LLM call count (`ceil(C/K)` calls per table).
+- **`columns_per_call`**: default is 10 (`variables.yml`); for wide tables (1000+ cols), consider tuning upward to reduce LLM call count (`ceil(C/K)` calls per table).
 
 ## Scale Reference
 
