@@ -12,7 +12,7 @@ Most important settings in `variables.yml`:
 
 **Model & Performance:**
 - `model`: LLM endpoint (recommend `databricks-claude-sonnet-4-6`)
-- `columns_per_call`: Columns per LLM call (default 20; 5-10 for richer per-column context)
+- `columns_per_call`: Columns per LLM call (default 10; 5-10 for richer per-column context)
 - `temperature`: Model creativity (0.1 for consistency)
 - `max_tokens`: Maximum output length
 
