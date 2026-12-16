@@ -12,7 +12,7 @@ Most important settings in `variables.yml`:
 
 **Model & Performance:**
 - `model`: LLM endpoint (recommend `databricks-claude-sonnet-4-6`)
-- `columns_per_call`: Columns per LLM call (default 20; 5-10 for richer per-column context)
+- `columns_per_call`: Columns per LLM call (default 10; 5-10 for richer per-column context)
 - `temperature`: Model creativity (0.1 for consistency)
 - `max_tokens`: Maximum output length
 
@@ -44,7 +44,7 @@ Most important settings in `variables.yml`:
 | temperature | Model temperature | 0.1 |
 | max_tokens | Maximum output tokens | 8192 |
 | max_prompt_length | Maximum prompt length | 16384 |
-| columns_per_call | Columns per LLM call | 20 |
+| columns_per_call | Columns per LLM call | 10 |
 | word_limit_per_cell | Max words per cell | 200 |
 | limit_prompt_based_on_cell_len | Truncate long cells | true |
 | apply_ddl | Apply DDL to tables | false |
